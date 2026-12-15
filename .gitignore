@@ -1,0 +1,16 @@
+# dependencies and OS/editor noise
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+
+# Local DSH state, profiles, credentials, and env files must never be committed
+.dsh/
+.agents/
+profiles/
+data/
+.plugin-manager/
+.dsh-market/
+*.credentials.yaml
+.env
+.env.*
