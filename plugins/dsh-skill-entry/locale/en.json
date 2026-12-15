@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Skill picker",
+    "description": "Adds a skill button beside the composer's add control: open it to browse this session's skills, then pick one to insert /name into the draft.",
+    "detail": "docs/DETAIL.md"
+  }
+}

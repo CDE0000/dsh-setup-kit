@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Skill picker">
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#2F6BFF"/>
+  <path d="M32 12l4.6 12.6L49.2 29l-12.6 4.4L32 46l-4.6-12.6L14.8 29l12.6-4.4L32 12z" fill="#FFFFFF"/>
+  <circle cx="46" cy="45" r="8" fill="#FFFFFF"/>
+  <path d="M46 40.5v9M41.5 45h9" stroke="#2F6BFF" stroke-width="3" stroke-linecap="round"/>
+</svg>
